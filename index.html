@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>第6回 おうちAIラボ Season2｜今どこにいる？実践確認＆悩み解決会</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet"/>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'Noto Sans JP', 'sans-serif'] },
+          colors: {
+            primary: "#F490A1",
+            "primary-dark": "#E87A8E",
+            mint: "#5BAFAF",
+            "mint-light": "#D4EEEE",
+            "mint-bg": "#F0F8F8",
+            "page-bg": "#F5F9F9",
+            "icon-bg": "#FFF0F2",
+            "text-main": "#2D3436",
+            "text-sub": "#6B7B7B",
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body { font-family: 'Inter', 'Noto Sans JP', sans-serif; background: #F5F9F9; }
+    .hero-gradient { background: linear-gradient(135deg, #F490A1 0%, #E87A8E 100%); }
+    html { scroll-behavior: smooth; }
+    .copy-btn { transition: all 0.2s; }
+    .copy-btn:hover { transform: scale(1.05); }
+    .copy-btn.copied { background: #10B981 !important; }
+  </style>
+</head>
+<body class="bg-page-bg text-text-main">
+
+<!-- ===== HEADER ===== -->
+<header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200">
+  <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between">
+    <div class="flex items-center gap-2">
+      <span class="material-icons-outlined text-mint text-xl">groups</span>
+      <span class="font-bold text-sm text-slate-700">第6回｜おうちAIラボ Season2</span>
+    </div>
+    <nav class="hidden sm:flex items-center gap-1 text-xs font-medium text-slate-500">
+      <a href="#part1" class="hover:text-mint px-2 py-1 rounded-md hover:bg-icon-bg transition-colors">振り返り</a>
+      <a href="#part2" class="hover:text-mint px-2 py-1 rounded-md hover:bg-icon-bg transition-colors">PDCA</a>
+      <a href="#part3" class="hover:text-mint px-2 py-1 rounded-md hover:bg-icon-bg transition-colors">よくある悩み</a>
+      <a href="#part4" class="hover:text-mint px-2 py-1 rounded-md hover:bg-icon-bg transition-colors">相談タイム</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero-gradient text-white">
+  <div class="max-w-5xl mx-auto px-4 py-14 text-center">
+    <p class="text-sm font-medium text-white/80 mb-2">2026年3月14日｜講師：コンマリ</p>
+    <h1 class="text-3xl md:text-4xl font-bold mb-3 leading-tight">今どこにいる？<br class="sm:hidden"/>実践確認＆悩み解決会</h1>
+    <p class="text-base text-white/90 mb-10">現在地を確認して、今日から動ける「1つの行動」を決めて帰ろう。</p>
+
+    <!-- 今日の流れ -->
+    <div class="flex flex-col md:flex-row items-center justify-center gap-3 md:gap-2">
+      <div class="bg-white rounded-xl px-5 py-3 flex items-center gap-3 shadow-sm min-w-[130px]">
+        <span class="material-icons-outlined text-mint text-2xl">history_edu</span>
+        <div class="text-left">
+          <p class="text-xs text-slate-500 font-medium">STEP 1</p>
+          <p class="text-sm font-bold text-slate-700">振り返り</p>
+        </div>
+      </div>
+      <span class="material-icons-outlined text-white/70 rotate-90 md:rotate-0 text-xl">arrow_forward</span>
+      <div class="bg-white rounded-xl px-5 py-3 flex items-center gap-3 shadow-sm min-w-[130px]">
+        <span class="material-icons-outlined text-mint text-2xl">autorenew</span>
+        <div class="text-left">
+          <p class="text-xs text-slate-500 font-medium">STEP 2</p>
+          <p class="text-sm font-bold text-slate-700">PDCA座学</p>
+        </div>
+      </div>
+      <span class="material-icons-outlined text-white/70 rotate-90 md:rotate-0 text-xl">arrow_forward</span>
+      <div class="bg-white rounded-xl px-5 py-3 flex items-center gap-3 shadow-sm min-w-[130px]">
+        <span class="material-icons-outlined text-mint text-2xl">quiz</span>
+        <div class="text-left">
+          <p class="text-xs text-slate-500 font-medium">STEP 3</p>
+          <p class="text-sm font-bold text-slate-700">よくある悩み</p>
+        </div>
+      </div>
+      <span class="material-icons-outlined text-white/70 rotate-90 md:rotate-0 text-xl">arrow_forward</span>
+      <div class="bg-white border-2 border-mint rounded-xl px-5 py-3 flex items-center gap-3 shadow-sm min-w-[130px]">
+        <span class="material-icons-outlined text-mint text-2xl">forum</span>
+        <div class="text-left">
+          <p class="text-xs text-slate-500 font-medium">STEP 4</p>
+          <p class="text-sm font-bold text-slate-700">相談タイム</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PART 1: Season2 振り返り ===== -->
+<section id="part1" class="bg-white py-12">
+  <div class="max-w-5xl mx-auto px-4">
+    <div class="text-center mb-8">
+      <span class="bg-icon-bg text-primary px-4 py-1 rounded-full text-sm font-bold">Part 1</span>
+      <h2 class="text-2xl font-bold mt-3">Season2 振り返り</h2>
+      <p class="text-slate-500 mt-2 text-sm">第1〜5回で何を学んで、今どこにいるか確認しよう。</p>
+    </div>
+
+    <div class="flex flex-col gap-3 max-w-2xl mx-auto mb-8">
+      <div class="bg-white rounded-xl p-4 border border-slate-200 shadow-sm flex items-center gap-4">
+        <div class="w-7 h-7 bg-primary text-text-main rounded-full flex items-center justify-center font-bold text-xs flex-shrink-0">1</div>
+        <div>
+          <p class="font-bold text-sm">AIツールの基本・アカウント登録</p>
+          <p class="text-xs text-slate-500 mt-0.5">Gemini・ChatGPT・ココナラ・X。まずスタートラインに立つ。</p>
+        </div>
+      </div>
+      <div class="bg-white rounded-xl p-4 border border-slate-200 shadow-sm flex items-center gap-4">
+        <div class="w-7 h-7 bg-primary text-text-main rounded-full flex items-center justify-center font-bold text-xs flex-shrink-0">2</div>
+        <div>
+          <p class="font-bold text-sm">リサーチ・商品コンセプト</p>
+          <p class="text-xs text-slate-500 mt-0.5">市場を調べ、「自分が売れるもの」を30分で見つける。</p>
+        </div>
+      </div>
+      <div class="bg-white rounded-xl p-4 border border-slate-200 shadow-sm flex items-center gap-4">
+        <div class="w-7 h-7 bg-primary text-text-main rounded-full flex items-center justify-center font-bold text-xs flex-shrink-0">3</div>
+        <div>
+          <p class="font-bold text-sm">サムネイル・プロフィール</p>
+          <p class="text-xs text-slate-500 mt-0.5">MiriCanvasで「見てもらえるビジュアル」を作る。</p>
+        </div>
+      </div>
+      <div class="bg-white rounded-xl p-4 border border-slate-200 shadow-sm flex items-center gap-4">
+        <div class="w-7 h-7 bg-primary text-text-main rounded-full flex items-center justify-center font-bold text-xs flex-shrink-0">4</div>
+        <div>
+          <p class="font-bold text-sm">出品・X投稿スタート</p>
+          <p class="text-xs text-slate-500 mt-0.5">ココナラに出品して、Xで発信を始める。</p>
+        </div>
+      </div>
+      <div class="bg-icon-bg border border-primary/20 rounded-xl p-4 flex items-center gap-4">
+        <div class="w-7 h-7 bg-primary text-text-main rounded-full flex items-center justify-center font-bold text-xs flex-shrink-0">5</div>
+        <div>
+          <p class="font-bold text-sm">自動投稿をセットアップする</p>
+          <p class="text-xs text-slate-600 mt-0.5">ツールを使って投稿を自動化し、作業から解放される体制を整える。</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- チェックポイント -->
+    <div class="bg-mint-light/30 border-2 border-mint rounded-2xl p-6 max-w-2xl mx-auto">
+      <div class="flex items-start gap-3">
+        <span class="material-icons-outlined text-slate-700 text-2xl flex-shrink-0">checklist</span>
+        <div>
+          <p class="font-bold text-sm mb-2">今の自分、どこにいる？</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+            <div class="flex items-center gap-2 text-xs text-slate-700">
+              <span class="material-icons-outlined text-slate-400 text-base">radio_button_unchecked</span>ココナラに出品できた
+            </div>
+            <div class="flex items-center gap-2 text-xs text-slate-700">
+              <span class="material-icons-outlined text-slate-400 text-base">radio_button_unchecked</span>Xを投稿し始めた
+            </div>
+            <div class="flex items-center gap-2 text-xs text-slate-700">
+              <span class="material-icons-outlined text-slate-400 text-base">radio_button_unchecked</span>自動投稿の設定ができた
+            </div>
+            <div class="flex items-center gap-2 text-xs text-slate-700">
+              <span class="material-icons-outlined text-slate-400 text-base">radio_button_unchecked</span>まだ出品できていない
+            </div>
+          </div>
+          <p class="text-xs text-slate-500 mt-3">どこにいても大丈夫。今日は"次の一手"を見つける日。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PART 2: PDCAミニ座学 ===== -->
+<section id="part2" class="bg-mint-bg py-12">
+  <div class="max-w-5xl mx-auto px-4">
+    <div class="text-center mb-8">
+      <span class="bg-icon-bg text-primary px-4 py-1 rounded-full text-sm font-bold">Part 2</span>
+      <h2 class="text-2xl font-bold mt-3">PDCAで改善を回す</h2>
+      <p class="text-slate-500 mt-2 text-sm">「やる気があるのに続かない」はPDCAの回し方が原因のことが多い。</p>
+    </div>
+
+    <!-- PDCAとは -->
+    <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-3xl mx-auto mb-10">
+      <div class="bg-white rounded-2xl p-4 text-center border border-primary/20 shadow-sm">
+        <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center font-bold text-white text-lg mx-auto mb-2">P</div>
+        <p class="font-bold text-sm text-text-main">Plan</p>
+        <p class="text-xs text-slate-500 mt-1">計画する</p>
+        <p class="text-xs text-slate-400 mt-1">「今週、何を1つ試す？」</p>
+      </div>
+      <div class="bg-white rounded-2xl p-4 text-center border border-primary/20 shadow-sm">
+        <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center font-bold text-white text-lg mx-auto mb-2">D</div>
+        <p class="font-bold text-sm text-text-main">Do</p>
+        <p class="text-xs text-slate-500 mt-1">実行する</p>
+        <p class="text-xs text-slate-400 mt-1">「決めたことだけやる」</p>
+      </div>
+      <div class="bg-white rounded-2xl p-4 text-center border border-primary/20 shadow-sm">
+        <div class="w-10 h-10 bg-mint rounded-full flex items-center justify-center font-bold text-white text-lg mx-auto mb-2">C</div>
+        <p class="font-bold text-sm text-text-main">Check</p>
+        <p class="text-xs text-slate-500 mt-1">確認する</p>
+        <p class="text-xs text-slate-400 mt-1">「数字を1つ見る」</p>
+      </div>
+      <div class="bg-white rounded-2xl p-4 text-center border border-primary/20 shadow-sm">
+        <div class="w-10 h-10 bg-mint rounded-full flex items-center justify-center font-bold text-white text-lg mx-auto mb-2">A</div>
+        <p class="font-bold text-sm text-text-main">Action</p>
+        <p class="text-xs text-slate-500 mt-1">改善する</p>
+        <p class="text-xs text-slate-400 mt-1">「続ける／やめる／変える」</p>
+      </div>
+    </div>
+
+    <!-- よくある間違い -->
+    <div class="mb-8">
+      <h3 class="font-bold text-sm mb-4 flex items-center gap-2">
+        <span class="material-icons-outlined text-primary text-xl">warning_amber</span>
+        よくある間違いPDCA
+      </h3>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div class="bg-white border border-slate-200 rounded-xl p-5">
+          <span class="bg-icon-bg text-primary px-2 py-0.5 rounded text-xs font-bold">P 計画</span>
+          <p class="font-bold text-sm mt-2 mb-1">計画に時間をかけすぎ</p>
+          <p class="text-xs text-slate-500">→ D（実行）が少ない。計画は1分で決めていい。</p>
+        </div>
+        <div class="bg-white border border-slate-200 rounded-xl p-5">
+          <span class="bg-icon-bg text-primary px-2 py-0.5 rounded text-xs font-bold">D 実行</span>
+          <p class="font-bold text-sm mt-2 mb-1">そもそも行動していない</p>
+          <p class="text-xs text-slate-500">→ 「完璧な準備が整ったら」は永遠に来ない。60点で動く。</p>
+        </div>
+        <div class="bg-white border border-slate-200 rounded-xl p-5">
+          <span class="bg-icon-bg text-primary px-2 py-0.5 rounded text-xs font-bold">C 確認</span>
+          <p class="font-bold text-sm mt-2 mb-1">数字を見ない</p>
+          <p class="text-xs text-slate-500">→ 何が効いたかわからないまま続ける。感覚で動かない。</p>
+        </div>
+        <div class="bg-white border border-slate-200 rounded-xl p-5">
+          <span class="bg-icon-bg text-primary px-2 py-0.5 rounded text-xs font-bold">A 改善</span>
+          <p class="font-bold text-sm mt-2 mb-1">改善が大きすぎる</p>
+          <p class="text-xs text-slate-500">→ 全部変えようとして続かない。1つだけ変える。</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 正しいPDCA -->
+    <div class="mb-8">
+      <h3 class="font-bold text-sm mb-4 flex items-center gap-2">
+        <span class="material-icons-outlined text-mint text-xl">check_circle</span>
+        正しい「小さいPDCA」
+      </h3>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div class="bg-icon-bg border border-primary/20 rounded-xl p-5 flex items-start gap-4">
+          <span class="w-8 h-8 bg-primary text-text-main rounded-full flex items-center justify-center font-bold text-sm flex-shrink-0">P</span>
+          <div>
+            <p class="font-bold text-sm mb-1">今週試すことを「1つだけ」決める</p>
+            <p class="text-xs text-slate-600">「投稿を増やす」より「水曜日に1投稿だけ試す」くらい小さく。</p>
+          </div>
+        </div>
+        <div class="bg-icon-bg border border-primary/20 rounded-xl p-5 flex items-start gap-4">
+          <span class="w-8 h-8 bg-primary text-text-main rounded-full flex items-center justify-center font-bold text-sm flex-shrink-0">D</span>
+          <div>
+            <p class="font-bold text-sm mb-1">決めたことだけやる（増やさない）</p>
+            <p class="text-xs text-slate-600">やりながら「あれもこれも」は禁止。増やしたいなら次の週。</p>
+          </div>
+        </div>
+        <div class="bg-icon-bg border border-primary/20 rounded-xl p-5 flex items-start gap-4">
+          <span class="w-8 h-8 bg-primary text-text-main rounded-full flex items-center justify-center font-bold text-sm flex-shrink-0">C</span>
+          <div>
+            <p class="font-bold text-sm mb-1">数字を「1つだけ」記録する</p>
+            <p class="text-xs text-slate-600">インプレッション or ココナラ閲覧数。全部見なくていい。</p>
+          </div>
+        </div>
+        <div class="bg-icon-bg border border-primary/20 rounded-xl p-5 flex items-start gap-4">
+          <span class="w-8 h-8 bg-primary text-text-main rounded-full flex items-center justify-center font-bold text-sm flex-shrink-0">A</span>
+          <div>
+            <p class="font-bold text-sm mb-1">「続ける / やめる / 変える」の3択で判断</p>
+            <p class="text-xs text-slate-600">複雑に考えない。この3択だけ。判断に1分以上かけない。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-mint-light/30 border-2 border-mint rounded-2xl p-6 max-w-2xl mx-auto">
+      <div class="flex items-start gap-3">
+        <span class="material-icons-outlined text-slate-700 text-2xl flex-shrink-0">smart_toy</span>
+        <div>
+          <p class="font-bold text-sm mb-1">AIをPDCAの壁打ち相手に使う</p>
+          <p class="text-sm text-slate-700">ChatGPTに「この数字を見てください。改善策を3つ教えてください」と聞くだけでOK。分析はAIに任せて、自分は「どれを試すか」を決めるだけ。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PART 3: よくある悩み ===== -->
+<section id="part3" class="bg-white py-12">
+  <div class="max-w-5xl mx-auto px-4">
+    <div class="text-center mb-3">
+      <span class="bg-icon-bg text-primary px-4 py-1 rounded-full text-sm font-bold">Part 3</span>
+      <h2 class="text-2xl font-bold mt-3">よくある悩み＆解決策</h2>
+      <p class="text-slate-500 mt-2 text-sm">あなただけじゃない。第1〜5回で繰り返し出てきた悩みをまとめた。</p>
+    </div>
+    <p class="text-xs text-slate-400 text-center mb-8">当日もリアルタイムで質問を受け付けます。</p>
+
+    <div class="space-y-5 max-w-3xl mx-auto">
+
+      <!-- Q1: 出品後の不安 -->
+      <div class="rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+        <!-- 問い -->
+        <div class="bg-slate-50 border-b border-slate-200 px-6 py-4 flex items-center gap-3">
+          <span class="bg-mint/10 text-mint text-xs font-bold px-2 py-0.5 rounded-md flex-shrink-0">Q</span>
+          <div class="flex items-center gap-2 flex-1">
+            <span class="material-icons-outlined text-mint text-lg flex-shrink-0">storefront</span>
+            <p class="font-bold text-sm text-slate-800">出品したあとが不安。ココナラで目に留まるのが難しい</p>
+          </div>
+          <p class="text-xs text-slate-400 flex-shrink-0 hidden sm:block">第2回・第4回</p>
+        </div>
+        <!-- 解決策 -->
+        <div class="bg-white px-6 py-5">
+          <p class="text-xs font-bold text-mint mb-3 flex items-center gap-1">
+            <span class="material-icons-outlined text-sm">tips_and_updates</span>解決策
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="flex items-start gap-3">
+              <span class="material-icons-outlined text-mint text-base flex-shrink-0 mt-0.5">check_circle</span>
+              <div>
+                <p class="text-sm font-bold mb-1">出して正解。最初の1本は「実験台」</p>
+                <p class="text-xs text-slate-500">完璧を目指すより、出してフィードバックをもらう方が100倍早い。</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <span class="material-icons-outlined text-mint text-base flex-shrink-0 mt-0.5">alt_route</span>
+              <div>
+                <p class="text-sm font-bold mb-1">ココナラ単体では難しい。X導線が前提</p>
+                <p class="text-xs text-slate-500">Xで「信頼できそう」と思ってもらってからココナラへ誘導する流れを作る。売れない＝導線が切れているケースが多い。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q2: ジャンル・商品選び -->
+      <div class="rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+        <!-- 問い -->
+        <div class="bg-slate-50 border-b border-slate-200 px-6 py-4 flex items-center gap-3">
+          <span class="bg-mint/10 text-mint text-xs font-bold px-2 py-0.5 rounded-md flex-shrink-0">Q</span>
+          <div class="flex items-center gap-2 flex-1">
+            <span class="material-icons-outlined text-mint text-lg flex-shrink-0">search</span>
+            <p class="font-bold text-sm text-slate-800">やりたいジャンルの需要がない。60点の見極め方がわからない</p>
+          </div>
+          <p class="text-xs text-slate-400 flex-shrink-0 hidden sm:block">第2回・ハンズオン</p>
+        </div>
+        <!-- 解決策 -->
+        <div class="bg-white px-6 py-5">
+          <p class="text-xs font-bold text-mint mb-3 flex items-center gap-1">
+            <span class="material-icons-outlined text-sm">tips_and_updates</span>解決策
+          </p>
+          <div class="space-y-4">
+            <div class="flex items-start gap-3">
+              <span class="material-icons-outlined text-slate-400 text-base flex-shrink-0 mt-0.5">merge_type</span>
+              <div>
+                <p class="text-sm font-bold mb-1">「需要がない」は本当か？掛け合わせで探す</p>
+                <p class="text-xs text-slate-500">「ライティング」単体は激戦。「AI×ライティング」「ChatGPTで書く○○」で絞ると需要が出てくる。ココナラで「AI」を組み合わせて検索してみる。</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <span class="material-icons-outlined text-slate-400 text-base flex-shrink-0 mt-0.5">grade</span>
+              <div>
+                <p class="text-sm font-bold mb-1">60点の見極め：2条件を満たせばOK</p>
+                <p class="text-xs text-slate-500">①「どうやってるの？」と誰かに聞かれたことがある　②検索しても一発では出てこない。「1歩先の自分」を売る発想で。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q3: 継続・時間 -->
+      <div class="rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+        <!-- 問い -->
+        <div class="bg-slate-50 border-b border-slate-200 px-6 py-4 flex items-center gap-3">
+          <span class="bg-mint/10 text-mint text-xs font-bold px-2 py-0.5 rounded-md flex-shrink-0">Q</span>
+          <div class="flex items-center gap-2 flex-1">
+            <span class="material-icons-outlined text-mint text-lg flex-shrink-0">battery_charging_full</span>
+            <p class="font-bold text-sm text-slate-800">継続が難しい。ハンズオンに参加できない</p>
+          </div>
+          <p class="text-xs text-slate-400 flex-shrink-0 hidden sm:block">第2回・第5回</p>
+        </div>
+        <!-- 解決策 -->
+        <div class="bg-white px-6 py-5">
+          <p class="text-xs font-bold text-mint mb-3 flex items-center gap-1">
+            <span class="material-icons-outlined text-sm">tips_and_updates</span>解決策
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="flex items-start gap-3">
+              <span class="material-icons-outlined text-mint text-base flex-shrink-0 mt-0.5">play_circle</span>
+              <div>
+                <p class="text-sm font-bold mb-1">聞く時間と動かす時間を分ける</p>
+                <p class="text-xs text-slate-500">セミナーは「聞く」に集中。アーカイブを手を動かしながら見る、が最速。ハンズオン不参加でもアーカイブ実践でOK。</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <span class="material-icons-outlined text-mint text-base flex-shrink-0 mt-0.5">flag</span>
+              <div>
+                <p class="text-sm font-bold mb-1">「早く勉強」より「1個動かす」</p>
+                <p class="text-xs text-slate-500">知識を増やすより行動を増やす方が早い。「毎日やる」をやめて週3回コツコツの方が長く続く。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q4: X投稿ネタ ＋ 実際にやってみる -->
+      <div class="rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+        <!-- 問い -->
+        <div class="bg-slate-50 border-b border-slate-200 px-6 py-4 flex items-center gap-3">
+          <span class="bg-mint/10 text-mint text-xs font-bold px-2 py-0.5 rounded-md flex-shrink-0">Q</span>
+          <div class="flex items-center gap-2 flex-1">
+            <span class="material-icons-outlined text-mint text-lg flex-shrink-0">edit</span>
+            <p class="font-bold text-sm text-slate-800">X投稿ネタが尽きる。何を投稿すればいいかわからない</p>
+          </div>
+          <p class="text-xs text-slate-400 flex-shrink-0 hidden sm:block">第1回・第5回・複数回</p>
+        </div>
+        <!-- 解決策 -->
+        <div class="bg-white px-6 py-5">
+          <p class="text-xs font-bold text-mint mb-3 flex items-center gap-1">
+            <span class="material-icons-outlined text-sm">tips_and_updates</span>解決策
+          </p>
+          <p class="text-sm font-bold text-slate-700 mb-3">3パターンローテーション、週3回だけ回す</p>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-3">
+            <div class="bg-slate-50 rounded-xl p-3 text-center">
+              <span class="material-icons-outlined text-mint text-2xl mb-1 block">lightbulb</span>
+              <p class="text-xs font-bold">自分の気づき</p>
+              <p class="text-xs text-slate-500 mt-1">今日学んだことをそのまま書く</p>
+            </div>
+            <div class="bg-slate-50 rounded-xl p-3 text-center">
+              <span class="material-icons-outlined text-mint text-2xl mb-1 block">record_voice_over</span>
+              <p class="text-xs font-bold">お客さんの悩みへの答え</p>
+              <p class="text-xs text-slate-500 mt-1">「3ヶ月前の自分」に語りかける</p>
+            </div>
+            <div class="bg-slate-50 rounded-xl p-3 text-center">
+              <span class="material-icons-outlined text-mint text-2xl mb-1 block">edit_note</span>
+              <p class="text-xs font-bold">作業日記</p>
+              <p class="text-xs text-slate-500 mt-1">今日やったことを正直に書く</p>
+            </div>
+          </div>
+          <p class="text-xs text-slate-500">商品URLを毎回貼るより「この商品を使ってどうなるか」を語る投稿の方が刺さる。</p>
+        </div>
+
+        <!-- 実際にやってみる（独立ブロック） -->
+        <div class="bg-mint-bg border-t-2 border-mint/30 px-6 py-5">
+          <p class="text-sm font-bold text-slate-800 mb-4 flex items-center gap-2">
+            <span class="material-icons-outlined text-mint">play_circle</span>
+            実際にやってみる ─ 投稿ネタ無限生成術
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-5">
+            <div class="bg-white rounded-xl p-4 border border-mint/20 flex items-start gap-3">
+              <div class="w-6 h-6 bg-mint text-white rounded-full flex items-center justify-center font-bold text-xs flex-shrink-0">1</div>
+              <div>
+                <p class="text-xs font-bold mb-1">ターゲットの悩みを10個出す</p>
+                <p class="text-xs text-slate-500">「〇〇で困っている人の悩みを10個出して」</p>
+              </div>
+            </div>
+            <div class="bg-white rounded-xl p-4 border border-mint/20 flex items-start gap-3">
+              <div class="w-6 h-6 bg-mint text-white rounded-full flex items-center justify-center font-bold text-xs flex-shrink-0">2</div>
+              <div>
+                <p class="text-xs font-bold mb-1">解決策を3つずつ出す</p>
+                <p class="text-xs text-slate-500">「それぞれの悩みに対する解決策を3つずつ教えて」</p>
+              </div>
+            </div>
+            <div class="bg-white rounded-xl p-4 border border-mint/20 flex items-start gap-3">
+              <div class="w-6 h-6 bg-mint text-white rounded-full flex items-center justify-center font-bold text-xs flex-shrink-0">3</div>
+              <div>
+                <p class="text-xs font-bold mb-1">投稿の型に当てはめる</p>
+                <p class="text-xs text-slate-500">下のプロンプトに流し込むだけで投稿完成</p>
+              </div>
+            </div>
+          </div>
+          <p class="text-xs font-bold text-slate-600 mb-2">コピーして使えるプロンプト</p>
+          <div class="bg-[#1e1e1e] rounded-xl p-5 relative">
+            <button onclick="copyPrompt(this, 'prompt-post')" class="copy-btn absolute top-3 right-3 bg-slate-600 text-white text-xs px-3 py-1.5 rounded-lg flex items-center gap-1.5">
+              <span class="material-icons-outlined text-base">content_copy</span> コピー
+            </button>
+            <pre id="prompt-post" class="text-slate-200 text-xs leading-relaxed whitespace-pre-wrap">あなたはSNS運用のプロです。
+以下のターゲットが抱える悩みを10個リストアップし、
+それぞれに対してX投稿用のツイート（140文字以内）を1つずつ作成してください。
+
+【ターゲット】
+[あなたのターゲットを入力]
+
+【投稿の型】
+1行目：共感を呼ぶ問いかけ
+2行目：解決策のヒント
+3行目：自分の商品への自然な誘導（押し売り感なし）
+
+トーンは親しみやすく、専門用語は使わないでください。</pre>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== PART 4: 相談タイム＋アクションプラン ===== -->
+<section id="part4" class="bg-mint-bg py-12">
+  <div class="max-w-5xl mx-auto px-4">
+    <div class="text-center mb-8">
+      <span class="bg-icon-bg text-primary px-4 py-1 rounded-full text-sm font-bold">Part 4</span>
+      <h2 class="text-2xl font-bold mt-3">相談タイム</h2>
+      <p class="text-slate-500 mt-2 text-sm">今の自分の状況を話してみよう。「発表」じゃないので、ラフに。</p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 max-w-2xl mx-auto mb-10">
+      <div class="bg-white rounded-2xl p-6 border border-primary/20 flex items-start gap-4">
+        <span class="material-icons-outlined text-mint text-3xl flex-shrink-0">celebration</span>
+        <div>
+          <p class="font-bold text-sm mb-1">できた！</p>
+          <p class="text-xs text-slate-500">出品できた、投稿できた、コンテンツ作れた。小さくても話してね。</p>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl p-6 border border-primary/20 flex items-start gap-4">
+        <span class="material-icons-outlined text-primary text-3xl flex-shrink-0">help_outline</span>
+        <div>
+          <p class="font-bold text-sm mb-1">困ってる</p>
+          <p class="text-xs text-slate-500">どこで止まってる？具体的に話すと的確なアドバイスがもらえる。</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- アクションプラン -->
+    <div class="max-w-2xl mx-auto">
+      <div class="bg-icon-bg border border-primary/20 rounded-2xl p-6 mb-6">
+        <h3 class="font-bold text-base mb-4 flex items-center gap-2">
+          <span class="material-icons-outlined text-mint text-xl">edit</span>
+          今日決める：次の2週間アクション
+        </h3>
+        <div class="space-y-3">
+          <div class="bg-white rounded-xl p-4 border border-slate-200">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="w-6 h-6 bg-primary text-text-main rounded-full flex items-center justify-center font-bold text-xs flex-shrink-0">1</span>
+              <p class="font-bold text-sm">今週試すこと：1つだけ</p>
+            </div>
+            <div class="h-8 bg-slate-50 rounded-md border border-dashed border-slate-300"></div>
+          </div>
+          <div class="bg-white rounded-xl p-4 border border-slate-200">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="w-6 h-6 bg-primary text-text-main rounded-full flex items-center justify-center font-bold text-xs flex-shrink-0">2</span>
+              <p class="font-bold text-sm">いつやるか：曜日と時間まで</p>
+            </div>
+            <div class="h-8 bg-slate-50 rounded-md border border-dashed border-slate-300"></div>
+          </div>
+          <div class="bg-white rounded-xl p-4 border border-slate-200">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="w-6 h-6 bg-primary text-text-main rounded-full flex items-center justify-center font-bold text-xs flex-shrink-0">3</span>
+              <p class="font-bold text-sm">計測する数字：インプレッション or 閲覧数</p>
+            </div>
+            <div class="h-8 bg-slate-50 rounded-md border border-dashed border-slate-300"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 今週の宿題 -->
+      <div class="bg-primary/10 border-2 border-primary/30 rounded-2xl p-6 mb-4">
+        <h3 class="font-bold text-base mb-1 flex items-center gap-2">
+          <span class="material-icons-outlined text-primary text-xl">assignment</span>
+          今週の宿題 ─ Do をやりきる
+        </h3>
+        <p class="text-xs text-slate-500 mb-4">次回は具体的に数値を分析していきます。しっかり数値を見るためにも、今週はDoの部分をやりきりましょう。</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div class="bg-white rounded-xl p-4 border border-primary/20 flex items-start gap-3">
+            <span class="material-icons-outlined text-primary text-xl flex-shrink-0">today</span>
+            <div>
+              <p class="font-bold text-sm mb-0.5">毎日1投稿（最低ライン）</p>
+              <p class="text-xs text-slate-500">継続できることが第一。まずここから。</p>
+            </div>
+          </div>
+          <div class="bg-white rounded-xl p-4 border border-primary/20 flex items-start gap-3">
+            <span class="material-icons-outlined text-primary text-xl flex-shrink-0">trending_up</span>
+            <div>
+              <p class="font-bold text-sm mb-0.5">できれば1日3投稿</p>
+              <p class="text-xs text-slate-500">時間帯・内容ごとに数字の伸びを検証できる。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 修了証 -->
+      <div class="bg-white border border-slate-200 rounded-2xl p-6 mb-4 flex items-start gap-4">
+        <span class="material-icons-outlined text-mint text-3xl flex-shrink-0">workspace_premium</span>
+        <div>
+          <p class="font-bold text-sm mb-1">全7回のワーク提出で修了証がもらえます</p>
+          <p class="text-xs text-slate-500 mb-2">今からアーカイブ視聴でもOK。ワークを出していない回は、アーカイブを見ながら取り組んでみてください。</p>
+          <div class="flex flex-wrap gap-2">
+            <span class="bg-slate-100 text-slate-600 text-xs px-2.5 py-1 rounded-full">第1回〜第7回</span>
+            <span class="bg-slate-100 text-slate-600 text-xs px-2.5 py-1 rounded-full">アーカイブ視聴でもOK</span>
+            <span class="bg-slate-100 text-slate-600 text-xs px-2.5 py-1 rounded-full">ワーク全提出が条件</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 次回予告 -->
+      <div class="bg-slate-800 text-white rounded-2xl p-6 flex items-start gap-4">
+        <span class="material-icons-outlined text-mint text-2xl flex-shrink-0">event</span>
+        <div>
+          <p class="text-xs text-white/60 mb-1">Next Session</p>
+          <p class="font-bold text-base">第7回（3/21）ふくさん</p>
+          <p class="text-sm text-white/80 mt-1">AIで自分をアップデートし続ける方法</p>
+          <p class="text-xs text-white/60 mt-2">今日学んだPDCAをAIと組み合わせ、さらに実践的に深めていきます。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SUMMARY ===== -->
+<section class="hero-gradient text-white py-12">
+  <div class="max-w-5xl mx-auto px-4 text-center">
+    <p class="text-sm font-medium text-white/80 mb-2">Today's Summary</p>
+    <h2 class="text-2xl font-bold mb-8">今日持ち帰るもの</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-2xl mx-auto mb-8">
+      <div class="bg-white/20 backdrop-blur rounded-xl p-5 flex items-center gap-3">
+        <span class="material-icons-outlined text-3xl flex-shrink-0">autorenew</span>
+        <p class="font-bold text-sm text-left">小さいPDCAで自分の活動を改善できる</p>
+      </div>
+      <div class="bg-white/20 backdrop-blur rounded-xl p-5 flex items-center gap-3">
+        <span class="material-icons-outlined text-3xl flex-shrink-0">edit</span>
+        <p class="font-bold text-sm text-left">X投稿は3パターンで週3回回すだけ</p>
+      </div>
+      <div class="bg-white/20 backdrop-blur rounded-xl p-5 flex items-center gap-3">
+        <span class="material-icons-outlined text-3xl flex-shrink-0">alt_route</span>
+        <p class="font-bold text-sm text-left">売れない＝ジャンルより導線の問題が多い</p>
+      </div>
+      <div class="bg-white/20 backdrop-blur rounded-xl p-5 flex items-center gap-3">
+        <span class="material-icons-outlined text-3xl flex-shrink-0">flag</span>
+        <p class="font-bold text-sm text-left">次の2週間でやること1つが決まった</p>
+      </div>
+    </div>
+    <p class="text-white/80 text-sm">「一個動かすこと」がゴール。今日ここに来たこと、それだけでもう動いてる。</p>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="bg-white border-t border-slate-200 py-6">
+  <div class="max-w-5xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-400">
+    <div class="flex items-center gap-2">
+      <span class="material-icons-outlined text-mint text-base">groups</span>
+      <span class="font-medium text-slate-600">おうちAIラボ Season2｜第6回</span>
+    </div>
+    <span>配布資料｜2026年3月</span>
+  </div>
+</footer>
+
+<script>
+function copyPrompt(button, promptId) {
+  const promptElement = document.getElementById(promptId);
+  const text = promptElement.innerText;
+  navigator.clipboard.writeText(text).then(() => {
+    button.classList.add('copied');
+    button.innerHTML = '<span class="material-icons-outlined text-base">check</span> コピー完了';
+    setTimeout(() => {
+      button.classList.remove('copied');
+      button.innerHTML = '<span class="material-icons-outlined text-base">content_copy</span> コピー';
+    }, 2000);
+  }).catch(() => { alert('コピーに失敗しました'); });
+}
+</script>
+</body>
+</html>
